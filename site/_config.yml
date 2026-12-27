@@ -1,7 +1,0 @@
-title: k45w4ra
-description: Just a pwner
-url: https://k45w4ra.github.io
-permalink: /:title/
-defaults:
-  - scope: { path: "", type: posts }
-    values: { layout: post }
