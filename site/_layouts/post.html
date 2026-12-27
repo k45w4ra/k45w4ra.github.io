@@ -1,0 +1,10 @@
+---
+layout: default
+---
+<article>
+  <h1>{{ page.title | escape }}</h1>
+  <p class="meta"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%-d %B %Y" }}</time>{% for tag in page.tags %} <span>#{{ tag }}</span>{% endfor %}</p>
+  {% if page.cover %}<img class="cover" src="{{ page.cover }}" alt="">{% endif %}
+  {{ content }}
+  {% if page.medium %}<p class="origin">First published on <a href="{{ page.medium }}">Medium</a>.</p>{% endif %}
+</article>
